@@ -1,7 +1,6 @@
-# List of additions
-## Blocks
+# Blocks
 * [Block Extractor](Block-Extractor) and [Block Fabricator](Block-Fabricator)
-## Items
+# Items
 * [Matter](Matter)
 * [Entity Igniter](Entity-Igniter)
 * [Packs](Packs)
